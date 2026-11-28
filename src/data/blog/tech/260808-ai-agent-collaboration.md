@@ -13,7 +13,7 @@ tags:
   - ai
   - openrouter
 description: A messy, real multi-repo project with an AI agent, and what it taught me about AGENTS.md, SKILL.md, and the architecture of a thought-flow.
-featured: true
+featured: false
 draft: false
 ---
 
