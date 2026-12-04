@@ -11,7 +11,7 @@ tags:
   - linux
   - ai
 description: "Why a bad result with an AI agent is usually on you — the stack worth understanding, git as the agent's memory, the cloud drift, following the agent's pace, the patch-on-patch worry, and the four things never handed over alone"
-featured: true
+featured: false
 draft: false
 ---
 
