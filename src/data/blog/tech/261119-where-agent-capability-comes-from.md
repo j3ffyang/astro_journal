@@ -7,7 +7,7 @@ tags:
   - agent-memory
   - opencode
 description: "After deleting his OpenCode conversations, Jeff examines how rules, skills, and commit messages carry decisions into the next session."
-featured: false
+featured: true
 draft: false
 ---
 
